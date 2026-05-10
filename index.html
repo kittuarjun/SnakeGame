@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="top-bar" aria-label="Game stats">
+      <div>
+        <span class="label">Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div>
+        <span class="label">Best</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Snake board">
+      <canvas id="game" width="480" height="480" aria-label="Snake game board"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>Snake</h1>
+        <p>Press Space or tap Start</p>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Game controls">
+      <button id="startBtn" type="button">Start</button>
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </section>
+
+    <section class="pad" aria-label="Direction controls">
+      <button class="pad-btn up" type="button" data-dir="up" aria-label="Move up">▲</button>
+      <button class="pad-btn left" type="button" data-dir="left" aria-label="Move left">◀</button>
+      <button class="pad-btn right" type="button" data-dir="right" aria-label="Move right">▶</button>
+      <button class="pad-btn down" type="button" data-dir="down" aria-label="Move down">▼</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
